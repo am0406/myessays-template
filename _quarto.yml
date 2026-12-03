@@ -1,0 +1,35 @@
+project:
+  type: website
+  # never render or copy anything from the raw imports folder
+  render:
+    - "*.qmd"
+    - "!inbox/"
+
+website:
+  description: "A blog built with Quarto"
+  # No site-url: without it Quarto generates no sitemap.xml and no robots.txt
+  # sitemap line. The site is password-protected (see publish.sh), so it
+  # should not be discoverable.
+  title: "My Writing"
+  # search.json would contain the full text of every post unencrypted
+  search: false
+  navbar:
+    right:
+      - about.qmd
+      - icon: github
+        href: https://github.com/
+      - icon: bluesky
+        href: https://bsky.app/
+# Page-level search: false keeps every page out of search.json. The
+# website-level setting above only hides the search box; Quarto still writes
+# the full-text index unless each page opts out.
+search: false
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    include-in-header:
+      text: '<meta name="robots" content="noindex, nofollow">'

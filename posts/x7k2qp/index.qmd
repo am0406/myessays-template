@@ -1,0 +1,10 @@
+---
+title: "Explanation to my GitHub Stalkers"
+description: "A note on what this repo holds."
+date: "2026-12-03"
+featured: true
+---
+
+I wrote 50+ essays and papers during my time as an undergraduate at UChicago.
+They remain to be published; this is the non-encrypted example of how I store
+them.

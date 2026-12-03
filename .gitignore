@@ -1,0 +1,15 @@
+/.quarto/
+/_site/
+.DS_Store
+
+**/*.quarto_ipynb
+
+# local secrets: the StatiCrypt password and StatiCrypt's salt file
+.env
+.staticrypt.json
+
+# written by `quarto publish netlify`; holds your Netlify site ID and URL
+_publish.yml
+
+# raw imports: originals kept locally, not in git or on the site
+inbox/

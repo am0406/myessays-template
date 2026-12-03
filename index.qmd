@@ -1,0 +1,34 @@
+---
+title: "My Writing"
+listing:
+  # "Start here": posts with `featured: true` in their header
+  - id: featured
+    contents: posts
+    include:
+      featured: true
+    sort: "date desc"
+    type: default
+    fields: [title, description]
+    sort-ui: false
+    filter-ui: false
+  - id: all-posts
+    contents: posts
+    sort: "date desc"
+    date-format: "MMMM YYYY"
+    type: default
+    categories: true
+    sort-ui: false
+    filter-ui: false
+page-layout: full
+title-block-banner: true
+---
+
+## Start here
+
+::: {#featured}
+:::
+
+## All posts
+
+::: {#all-posts}
+:::
